@@ -48,7 +48,7 @@ Paso 1: Debemos de descargar e importar la clave GPG de GNS3:
 
 ```bash
 wget -qO- 'https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xf88f6d313016330404f710fc9a2fd067a2e3ef7b' | \
-  gpg --dearmor --output /etc/apt/trusted.gpg.d/gns3.gpg
+  sudo gpg --dearmor --output /etc/apt/trusted.gpg.d/gns3.gpg
 ```
 
 Paso 2: Añadir el repositorio de GNS3:
@@ -87,7 +87,7 @@ Paso 1: Debemos de descargar e importar la clave GPG de Docker:
 
 ```bash
 wget -qO- 'https://download.docker.com/linux/ubuntu/gpg' | \
-  gpg --dearmor --output /etc/apt/trusted.gpg.d/docker.gpg
+  sudo gpg --dearmor --output /etc/apt/trusted.gpg.d/docker.gpg
 ```
 
 Paso 2: Añadir el repositorio de Docker:
@@ -119,7 +119,7 @@ Paso 1: Debemos de descargar e importar la clave GPG de VirtualBox:
 
 ```bash
 wget -qO- 'https://www.virtualbox.org/download/oracle_vbox_2016.asc' | \
-  gpg --dearmor --output /etc/apt/trusted.gpg.d/virtualbox.gpg
+  sudo gpg --dearmor --output /etc/apt/trusted.gpg.d/virtualbox.gpg
 ```
 
 Paso 2: Añadir el repositorio de VirtualBox:

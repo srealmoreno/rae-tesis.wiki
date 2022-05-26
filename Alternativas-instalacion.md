@@ -145,3 +145,107 @@ Listo!
    ```
 
 Listo!
+
+### Debian
+
+#### Debian-Dependencias
+
+Primero debemos de instalar las dependencias:
+
+```bash
+sudo apt install gpg wget ca-certificates lsb-release
+```
+
+##### Debian-GNS3
+
+Probado con Debian 10 Buster y Debian 11
+
+1. Instalar dependencias de GNS3
+
+   ```bash
+   sudo DEBIAN_FRONTEND=noninteractive apt install \
+     python3-pip python3-setuptools python3-wheel python3-dev \
+     python3-pyqt5 python3-pyqt5.qtsvg python3-pyqt5.qtwebsockets \
+     qemu qemu-kvm qemu-utils libvirt-clients libvirt-daemon-system virtinst \
+     wireshark xtightvncviewer gcc
+   ```
+
+2. Instalar GNS3 a través de pip3:
+
+   ```bash
+   sudo pip3 install gns3-gui gns3-server
+   ```
+
+3. Habilitar grupos necesarios:
+
+   ```bash
+   yes | sudo DEBIAN_FRONTEND=teletype dpkg-reconfigure wireshark-common
+   ```
+
+4. Añadir nuestro usuario a los grupos correspondientes:
+
+   ```bash
+   sudo usermod -a -G libvirt,kvm,wireshark $USER
+   ```
+
+##### Debian-Docker
+
+1. Debemos de descargar e importar la clave GPG de Docker:
+
+   ```bash
+   wget -qO- 'https://download.docker.com/linux/debian/gpg' | \
+     sudo gpg --dearmor --output /etc/apt/trusted.gpg.d/docker.gpg
+   ```
+
+2. Añadir el repositorio de Docker:
+
+   ```bash
+   sudo tee /etc/apt/sources.list.d/docker.list <<EOF
+   deb [arch=amd64] https://download.docker.com/linux/debian $(lsb_release -cs) stable
+   EOF
+   ```
+
+3. Instalar Docker:
+
+   ```bash
+   sudo apt update && \
+     sudo apt install docker-ce docker-ce-cli containerd.io
+   ```
+
+4. Añadir nuestro usuario a los grupos correspondientes:
+
+   ```bash
+   sudo usermod -a -G docker $USER
+   ```
+
+##### Debian-VirtualBox
+
+1. Debemos de descargar e importar la clave GPG de VirtualBox:
+
+   ```bash
+   wget -qO- 'https://www.virtualbox.org/download/oracle_vbox_2016.asc' | \
+     sudo gpg --dearmor --output /etc/apt/trusted.gpg.d/virtualbox.gpg
+   ```
+
+2. Añadir el repositorio de VirtualBox:
+
+   ```bash
+   sudo tee /etc/apt/sources.list.d/virtualbox.list <<EOF
+   deb http://download.virtualbox.org/virtualbox/debian $(lsb_release -cs) contrib
+   EOF
+   ```
+
+3. Instalar VirtualBox:
+
+   ```bash
+   sudo apt update && \
+     sudo apt install virtualbox-6.1
+   ```
+
+4. Añadir nuestro usuario a los grupos correspondientes:
+
+   ```bash
+   sudo usermod -a -G vboxusers $USER
+   ```
+
+Listo!

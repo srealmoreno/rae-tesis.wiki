@@ -249,3 +249,80 @@ Probado con Debian 10 Buster y Debian 11
    ```
 
 Listo!
+
+### Arch
+
+#### Arch-Dependencias
+
+Primero debemos de instalar las dependencias:
+
+```bash
+sudo pacman -Sy git
+# Instalar yay
+git clone https://aur.archlinux.org/yay.git
+cd yay
+makepkg -si
+```
+
+##### Arch-GNS3
+
+1. Instalar Wireshark a través de yay:
+
+   ```bash
+   yay -S wireshark
+   ```
+
+2. Instalar dynamips y ubridge a través de yay:
+
+   ```bash
+   yay -S dynamips ubridge
+   ```
+
+3. Instalar GNS3 a través de yay:
+
+   ```bash
+   yay -S gns3-gui gns3-server
+   ln -s /usr/bin/wireshark ~/GNS3/wireshark/
+   ```
+
+4. Añadir nuestro usuario a los grupos correspondientes:
+
+   ```bash
+   sudo usermod -a -G kvm,wireshark $USER
+   ```
+
+##### Arch-Docker
+
+1. Instalar Docker a través de yay:
+
+   ```bash
+   yay -S docker
+   ```
+
+2. Añadir nuestro usuario a los grupos correspondientes:
+
+   ```bash
+   sudo usermod -a -G docker $USER
+   ```
+
+##### Arch-VirtualBox
+
+1. Instalar VirtualBox a través de yay:
+
+   ```bash
+   yay -S virtualbox6.1
+   ```
+
+2. Añadir nuestro usuario a los grupos correspondientes:
+
+   ```bash
+   sudo usermod -a -G vboxusers $USER
+   ```
+
+3. Cargar módulo de Virtualbox en el kernel:
+
+   ```bash
+   sudo modprobe vboxdrv
+   ```
+
+Listo!

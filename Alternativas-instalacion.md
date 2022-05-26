@@ -1,1 +1,146 @@
 # Alternativas de instalación
+
+Si tu no tienes una distribución Ubuntu o derivados o si el script de instalación no funciona correctamente, puedes instalar las herramientas de forma manual.
+
+- Instalación de herramientas:
+
+  - [Ubuntu](#ubuntu)
+    - [Dependencias](#ubuntu-dependencias)
+      - [Instalación de GNS3](#ubuntu-gns3)
+      - [Instalación de Docker](#ubuntu-docker)
+      - [Instalación de VirtualBox](#ubuntu-virtualbox)
+  - [Debian](#debian)
+    - [Dependencias](#debian-dependencias)
+      - [Instalación de GNS3](#debian-gns3)
+      - [Instalación de Docker](#debian-docker)
+      - [Instalación de VirtualBox](#debian-virtualbox)
+  - [Arch Linux](#arch)
+    - [Dependencias](#arch-dependencias)
+      - [Instalación de GNS3](#arch-gns3)
+      - [Instalación de Docker](#arch-docker)
+      - [Instalación de VirtualBox](#arch-virtualbox)
+  - [Kali](#kali)
+    - [Dependencias](#kali-dependencias)
+      - [Instalación de GNS3](#kali-gns3)
+      - [Instalación de Docker](#kali-docker)
+      - [Instalación de VirtualBox](#kali-virtualbox)
+
+- Plantillas y imagen Docker:
+
+  - [Importar imagen Docker](#importar-imagen-docker)
+  - [Crear plantillas para GNS3](#crear-plantillas-para-gns3)
+
+## Instalación de Herramientas
+
+### Ubuntu
+
+#### Ubuntu-Dependencias
+
+Primero debemos de instalar las dependencias:
+
+```bash
+sudo apt install gpg wget ca-certificates lsb-release
+```
+
+#### Ubuntu-GNS3
+
+Paso 1: Debemos de descargar e importar la clave GPG de GNS3:
+
+```bash
+wget -qO- 'https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xf88f6d313016330404f710fc9a2fd067a2e3ef7b' | \
+  gpg --dearmor --output /etc/apt/trusted.gpg.d/gns3.gpg
+```
+
+Paso 2: Añadir el repositorio de GNS3:
+
+```bash
+sudo tee /etc/apt/sources.list.d/gns3.list <<EOF
+deb http://ppa.launchpad.net/gns3/ppa/ubuntu $(lsb_release -cs) main
+#deb-src http://ppa.launchpad.net/gns3/ppa/ubuntu $(lsb_release -cs) main
+EOF
+```
+
+Paso 3: Instalar GNS3:
+
+```bash
+sudo apt update
+sudo DEBIAN_FRONTEND=noninteractive apt install gns3-gui gns3-server python3-six
+```
+
+Paso 4: Habilitar grupos necesarios:
+
+```bash
+yes | sudo DEBIAN_FRONTEND=teletype dpkg-reconfigure wireshark-common ubridge
+```
+
+Paso 5: Añadir nuestro usuario a los grupos correspondientes:
+
+```bash
+sudo usermod -a -G libvirt,kvm,ubridge,wireshark $USER
+```
+
+Listo!
+
+#### Ubuntu-Docker
+
+Paso 1: Debemos de descargar e importar la clave GPG de Docker:
+
+```bash
+wget -qO- 'https://download.docker.com/linux/ubuntu/gpg' | \
+  gpg --dearmor --output /etc/apt/trusted.gpg.d/docker.gpg
+```
+
+Paso 2: Añadir el repositorio de Docker:
+
+```bash
+sudo tee /etc/apt/sources.list.d/docker.list <<EOF
+deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable
+EOF
+```
+
+Paso 3: Instalar Docker:
+
+```bash
+sudo apt update
+sudo apt install docker-ce docker-ce-cli containerd.io
+```
+
+Paso 4: Añadir nuestro usuario a los grupos correspondientes:
+
+```bash
+sudo usermod -a -G docker $USER
+```
+
+Listo!
+
+#### Ubuntu-VirtualBox
+
+Paso 1: Debemos de descargar e importar la clave GPG de VirtualBox:
+
+```bash
+wget -qO- 'https://www.virtualbox.org/download/oracle_vbox_2016.asc' | \
+  gpg --dearmor --output /etc/apt/trusted.gpg.d/virtualbox.gpg
+```
+
+Paso 2: Añadir el repositorio de VirtualBox:
+
+```bash
+sudo tee /etc/apt/sources.list.d/virtualbox.list <<EOF
+deb http://download.virtualbox.org/virtualbox/debian $(lsb_release -cs) contrib
+EOF
+```
+
+Paso 3: Instalar VirtualBox:
+
+```bash
+sudo apt update
+sudo apt install virtualbox-6.1
+```
+
+Paso 4: Añadir nuestro usuario a los grupos correspondientes:
+
+```bash
+sudo usermod -a -G vboxusers $USER
+```
+
+Listo!

@@ -1,4 +1,4 @@
-# Alternativas de instalación
+# Alternativas de instalación 📖
 
 Si tu no tienes una distribución Ubuntu o derivados o si el script de instalación
 no funciona correctamente, puedes instalar las herramientas de forma manual.
@@ -9,7 +9,7 @@ no funciona correctamente, puedes instalar las herramientas de forma manual.
     - [Dependencias](#ubuntu-dependencias)
       - [Instalación de GNS3](#ubuntu-gns3)
       - [Instalación de Docker](#ubuntu-docker)
- |     - [Instalación de VirtualBox](#ubuntu-virtualbox)
+      - [Instalación de VirtualBox](#ubuntu-virtualbox)
   - [Debian](#debian)
     - [Dependencias](#debian-dependencias)
       - [Instalación de GNS3](#debian-gns3)
@@ -26,7 +26,7 @@ no funciona correctamente, puedes instalar las herramientas de forma manual.
       - [Instalación de Docker](#kali-docker)
       - [Instalación de VirtualBox](#kali-virtualbox)
 
-- Plantillas y imagen Docker:
+- Plantillas e imagen Docker:
 
   - [Importar imagen Docker](#importar-imagen-docker)
   - [Crear plantillas para GNS3](#crear-plantillas-para-gns3)
@@ -37,7 +37,7 @@ no funciona correctamente, puedes instalar las herramientas de forma manual.
 
 #### Ubuntu-Dependencias
 
-Primero debemos de instalar las dependencias:
+Instalar las dependencias:
 
 ```bash
 sudo apt install gpg wget ca-certificates lsb-release
@@ -45,7 +45,7 @@ sudo apt install gpg wget ca-certificates lsb-release
 
 ##### Ubuntu-GNS3
 
-1. Debemos de descargar e importar la clave GPG de GNS3:
+1. Descargar e importar la clave GPG de GNS3:
    <!-- markdownlint-disable MD013-->
    ```bash
    wget -qO- 'https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xf88f6d313016330404f710fc9a2fd067a2e3ef7b' | \
@@ -85,7 +85,7 @@ Listo!
 
 ##### Ubuntu-Docker
 
-1. Debemos de descargar e importar la clave GPG de Docker:
+1. Descargar e importar la clave GPG de Docker:
 
    ```bash
    wget -qO- 'https://download.docker.com/linux/ubuntu/gpg' | \
@@ -117,7 +117,7 @@ Listo!
 
 ##### Ubuntu-VirtualBox
 
-1. Debemos de descargar e importar la clave GPG de VirtualBox:
+1. Descargar e importar la clave GPG de VirtualBox:
 
    ```bash
    wget -qO- 'https://www.virtualbox.org/download/oracle_vbox_2016.asc' | \
@@ -151,7 +151,7 @@ Listo!
 
 #### Debian-Dependencias
 
-Primero debemos de instalar las dependencias:
+Instalar las dependencias:
 
 ```bash
 sudo apt install gpg wget ca-certificates lsb-release
@@ -191,7 +191,7 @@ Probado en Debian 10 Buster y Debian 11
 
 ##### Debian-Docker
 
-1. Debemos de descargar e importar la clave GPG de Docker:
+1. Descargar e importar la clave GPG de Docker:
 
    ```bash
    wget -qO- 'https://download.docker.com/linux/debian/gpg' | \
@@ -221,7 +221,7 @@ Probado en Debian 10 Buster y Debian 11
 
 ##### Debian-VirtualBox
 
-1. Debemos de descargar e importar la clave GPG de VirtualBox:
+1. Descargar e importar la clave GPG de VirtualBox:
 
    ```bash
    wget -qO- 'https://www.virtualbox.org/download/oracle_vbox_2016.asc' | \
@@ -255,7 +255,7 @@ Listo!
 
 #### Arch-Dependencias
 
-Primero debemos de instalar las dependencias:
+Instalar las dependencias:
 
 ```bash
 sudo pacman -Sy git
@@ -334,7 +334,7 @@ Listo!
 
 Probado en Kali Rolling
 
-Primero debemos de instalar las dependencias:
+Instalar las dependencias:
 
 ```bash
 sudo apt install gpg wget ca-certificates
@@ -372,7 +372,7 @@ sudo apt install gpg wget ca-certificates
 
 ##### Kali-Docker
 
-1. Debemos de descargar e importar la clave GPG de Docker:
+1. Descargar e importar la clave GPG de Docker:
 
    ```bash
    wget -qO- 'https://download.docker.com/linux/debian/gpg' | \
@@ -415,7 +415,7 @@ causar dependencias cruzadas.
    EOF
    ```
 
-2. Debemos de descargar e importar la clave GPG de VirtualBox:
+2. Descargar e importar la clave GPG de VirtualBox:
 
    ```bash
    wget -qO- 'https://www.virtualbox.org/download/oracle_vbox_2016.asc' | \

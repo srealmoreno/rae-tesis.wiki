@@ -77,6 +77,8 @@ sudo apt install gpg wget ca-certificates lsb-release
 
 5. Añadir nuestro usuario a los grupos correspondientes:
 
+   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
+
    ```bash
    sudo usermod -a -G libvirt,kvm,ubridge,wireshark $USER
    ```
@@ -109,6 +111,8 @@ Listo!
 
 4. Añadir nuestro usuario a los grupos correspondientes:
 
+   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
+
    ```bash
    sudo usermod -a -G docker $USER
    ```
@@ -140,6 +144,8 @@ Listo!
    ```
 
 4. Añadir nuestro usuario a los grupos correspondientes:
+
+   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
 
    ```bash
    sudo usermod -a -G vboxusers $USER
@@ -185,6 +191,8 @@ Probado en Debian 10 Buster y Debian 11
 
 4. Añadir nuestro usuario a los grupos correspondientes:
 
+   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
+
    ```bash
    sudo usermod -a -G libvirt,kvm,wireshark $USER
    ```
@@ -215,6 +223,8 @@ Probado en Debian 10 Buster y Debian 11
 
 4. Añadir nuestro usuario a los grupos correspondientes:
 
+   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
+
    ```bash
    sudo usermod -a -G docker $USER
    ```
@@ -244,6 +254,8 @@ Probado en Debian 10 Buster y Debian 11
    ```
 
 4. Añadir nuestro usuario a los grupos correspondientes:
+
+   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
 
    ```bash
    sudo usermod -a -G vboxusers $USER
@@ -288,6 +300,8 @@ makepkg -si
 
 4. Añadir nuestro usuario a los grupos correspondientes:
 
+   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
+
    ```bash
    sudo usermod -a -G kvm,wireshark $USER
    ```
@@ -302,6 +316,8 @@ makepkg -si
 
 2. Añadir nuestro usuario a los grupos correspondientes:
 
+   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
+
    ```bash
    sudo usermod -a -G docker $USER
    ```
@@ -315,6 +331,8 @@ makepkg -si
    ```
 
 2. Añadir nuestro usuario a los grupos correspondientes:
+
+   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
 
    ```bash
    sudo usermod -a -G vboxusers $USER
@@ -366,6 +384,8 @@ sudo apt install gpg wget ca-certificates
 
 4. Añadir nuestro usuario a los grupos correspondientes:
 
+   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
+
    ```bash
    sudo usermod -a -G libvirt,kvm,wireshark $USER
    ```
@@ -395,6 +415,8 @@ sudo apt install gpg wget ca-certificates
    ```
 
 4. Añadir nuestro usuario a los grupos correspondientes:
+
+   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
 
    ```bash
    sudo usermod -a -G docker $USER
@@ -438,6 +460,8 @@ causar dependencias cruzadas.
    ```
 
 5. Añadir nuestro usuario a los grupos correspondientes:
+
+   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
 
    ```bash
    sudo usermod -a -G vboxusers $USER

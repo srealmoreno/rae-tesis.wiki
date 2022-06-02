@@ -1,23 +1,26 @@
 # 🔧 Instalación de Herramientas
 
 Instalación de herramientas necesarias para la elaboración de las prácticas
+utilizando un script de bash.
 
 ## 📋 Requisitos
 
 - Sistema operativo Linux 🐧
-  - Ubuntu ⭕️
+  - [Ubuntu ⭕️](#ubuntu-️)
     - Bionic (18.04)
     - Focal (20.04)
     - Derivados
-  - Debian ꩜
+  - [Debian ꩜](#debian-)
     - Buster (10)
     - Bullseye (11)
+  - [Kali 🐉](#kali-)
+    - Rolling (2022
 - Usuario con permisos sudo 🥷
   
 ## 🔗 Alternativas
 
-Si tu sistema operativo no aparece en la lista, puedes instalar las herramientas
-de forma manual. visita [Alternativas de instalación](02-instalacion-alternativas)
+Si tu sistema operativo no aparece en la lista o si el script falla, puedes instalar
+las herramientas de forma manual. visita [Alternativas de instalación](02-instalacion-alternativas)
 
 ## 📦 Instalación
 
@@ -61,6 +64,28 @@ de forma manual. visita [Alternativas de instalación](02-instalacion-alternativ
 
     ```bash
     sudo ./rae-debian-install.sh
+    ```
+
+    ¿Cómo se utiliza el script? ver más [abajo](#-ejecución)
+
+### Kali 🐉
+
+1. Descarga el script de instalación
+
+    ```bash
+    wget https://raw.githubusercontent.com/srealmoreno/rae-tesis/main/scripts/rae-kali-install.sh
+    ```
+
+2. Dar permisos de ejecución
+
+    ```bash
+    chmod +x rae-kali-install.sh
+    ```
+
+3. Ejecuta el script
+
+    ```bash
+    sudo ./rae-kali-install.sh
     ```
 
     ¿Cómo se utiliza el script? ver más [abajo](#-ejecución)

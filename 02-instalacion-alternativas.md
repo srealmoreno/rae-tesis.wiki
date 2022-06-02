@@ -1,41 +1,42 @@
-# Alternativas de instalación 📖
+# 📖 Alternativas de instalación
 
-Si tu no tienes una distribución Ubuntu o derivados o si el script de instalación
-no funciona correctamente, puedes instalar las herramientas de forma manual.
+Si tu no tienes una distribución compatible con ningún [script] de instalación o
+si el script de instalación no funciona correctamente, puedes instalar las herramientas
+de forma manual.
 
-- Instalación de herramientas:
+- 🔧 Instalación de herramientas:
 
-  - [Ubuntu](#ubuntu)
-    - [Dependencias](#ubuntu-dependencias)
-      - [Instalación de GNS3](#ubuntu-gns3)
-      - [Instalación de Docker](#ubuntu-docker)
-      - [Instalación de VirtualBox](#ubuntu-virtualbox)
-  - [Debian](#debian)
-    - [Dependencias](#debian-dependencias)
-      - [Instalación de GNS3](#debian-gns3)
-      - [Instalación de Docker](#debian-docker)
-      - [Instalación de VirtualBox](#debian-virtualbox)
-  - [Arch Linux](#arch)
-    - [Dependencias](#arch-dependencias)
-      - [Instalación de GNS3](#arch-gns3)
-      - [Instalación de Docker](#arch-docker)
-      - [Instalación de VirtualBox](#arch-virtualbox)
-  - [Kali](#kali)
-    - [Dependencias](#kali-dependencias)
-      - [Instalación de GNS3](#kali-gns3)
-      - [Instalación de Docker](#kali-docker)
-      - [Instalación de VirtualBox](#kali-virtualbox)
+  - [Ubuntu ⭕️](#ubuntu-)
+    - [Dependencias 📋](#ubuntu-dependencias-)
+      - [Instalación de GNS3 🦎](#ubuntu-gns3-)
+      - [Instalación de Docker 🐋](#ubuntu-docker-)
+      - [Instalación de VirtualBox  📦](#ubuntu-virtualbox-)
+  - [Debian ꩜](#debian-)
+    - [Dependencias](#debian-dependencias-)
+      - [Instalación de GNS3 🦎](#debian-gns3-)
+      - [Instalación de Docker 🐋](#debian-docker-)
+      - [Instalación de VirtualBox 📦](#debian-virtualbox-)
+  - [Arch Linux 🅰️](#arch-)
+    - [Dependencias 📋](#arch-dependencias-)
+      - [Instalación de GNS3 🦎](#arch-gns3-)
+      - [Instalación de Docker 🐋](#arch-docker-)
+      - [Instalación de VirtualBox 📦](#arch-virtualbox-)
+  - [Kali 🐉](#kali-)
+    - [Dependencias 📋](#kali-dependencias-)
+      - [Instalación de GNS3 🦎](#kali-gns3-)
+      - [Instalación de Docker 🐋](#kali-docker-)
+      - [Instalación de VirtualBox 📦](#kali-virtualbox-)
 
-- Plantillas e imagen Docker:
+- 🚀 Plantillas e imagen Docker:
 
-  - [Importar imagen Docker](#importar-imagen-docker)
-  - [Crear plantillas para GNS3](#crear-plantillas-para-gns3)
+  - [Importar imagen Docker 🐋](#importar-imagen-docker)
+  - [Crear plantillas para GNS3 🦎](#crear-plantillas-para-gns3)
 
-## Instalación de Herramientas
+## 🔧 Instalación de Herramientas
 
-### Ubuntu
+### Ubuntu ⭕️
 
-#### Ubuntu-Dependencias
+#### Ubuntu Dependencias 📋
 
 Instalar las dependencias:
 
@@ -43,7 +44,7 @@ Instalar las dependencias:
 sudo apt install gpg wget ca-certificates lsb-release
 ```
 
-##### Ubuntu-GNS3
+##### Ubuntu GNS3 🦎
 
 1. Descargar e importar la clave GPG de GNS3:
    <!-- markdownlint-disable MD013-->
@@ -83,9 +84,7 @@ sudo apt install gpg wget ca-certificates lsb-release
    sudo usermod -a -G libvirt,kvm,ubridge,wireshark $USER
    ```
 
-Listo!
-
-##### Ubuntu-Docker
+##### Ubuntu Docker 🐋
 
 1. Descargar e importar la clave GPG de Docker:
 
@@ -117,9 +116,7 @@ Listo!
    sudo usermod -a -G docker $USER
    ```
 
-Listo!
-
-##### Ubuntu-VirtualBox
+##### Ubuntu VirtualBox 📦
 
 1. Descargar e importar la clave GPG de VirtualBox:
 
@@ -151,11 +148,9 @@ Listo!
    sudo usermod -a -G vboxusers $USER
    ```
 
-Listo!
+### Debian ꩜
 
-### Debian
-
-#### Debian-Dependencias
+#### Debian Dependencias 📋
 
 Instalar las dependencias:
 
@@ -163,7 +158,7 @@ Instalar las dependencias:
 sudo apt install gpg wget ca-certificates lsb-release
 ```
 
-##### Debian-GNS3
+##### Debian GNS3 🦎
 
 Probado en Debian 10 Buster y Debian 11
 
@@ -197,7 +192,7 @@ Probado en Debian 10 Buster y Debian 11
    sudo usermod -a -G libvirt,kvm,wireshark $USER
    ```
 
-##### Debian-Docker
+##### Debian Docker 🐋
 
 1. Descargar e importar la clave GPG de Docker:
 
@@ -229,7 +224,7 @@ Probado en Debian 10 Buster y Debian 11
    sudo usermod -a -G docker $USER
    ```
 
-##### Debian-VirtualBox
+##### Debian VirtualBox 📦
 
 1. Descargar e importar la clave GPG de VirtualBox:
 
@@ -261,11 +256,9 @@ Probado en Debian 10 Buster y Debian 11
    sudo usermod -a -G vboxusers $USER
    ```
 
-Listo!
+### Arch 🅰️
 
-### Arch
-
-#### Arch-Dependencias
+#### Arch Dependencias 📋
 
 Instalar las dependencias:
 
@@ -277,7 +270,7 @@ cd yay
 makepkg -si
 ```
 
-##### Arch-GNS3
+##### Arch GNS3 🦎
 
 1. Instalar Wireshark a través de yay:
 
@@ -306,7 +299,7 @@ makepkg -si
    sudo usermod -a -G kvm,wireshark $USER
    ```
 
-##### Arch-Docker
+##### Arch Docker 🐋
 
 1. Instalar Docker a través de yay:
 
@@ -322,7 +315,7 @@ makepkg -si
    sudo usermod -a -G docker $USER
    ```
 
-##### Arch-VirtualBox
+##### Arch VirtualBox 📦
 
 1. Instalar VirtualBox a través de yay:
 
@@ -344,11 +337,9 @@ makepkg -si
    sudo modprobe vboxdrv
    ```
 
-Listo!
+### Kali 🐉
 
-### Kali
-
-#### Kali-Dependencias
+#### Kali Dependencias 📋
 
 Probado en Kali Rolling
 
@@ -358,7 +349,7 @@ Instalar las dependencias:
 sudo apt install gpg wget ca-certificates
 ```
 
-##### Kali-GNS3
+##### Kali GNS3 🦎
 
 1. Instalar dependencias de GNS3
 
@@ -390,7 +381,7 @@ sudo apt install gpg wget ca-certificates
    sudo usermod -a -G libvirt,kvm,wireshark $USER
    ```
 
-##### Kali-Docker
+##### Kali Docker 🐋
 
 1. Descargar e importar la clave GPG de Docker:
 
@@ -422,7 +413,7 @@ sudo apt install gpg wget ca-certificates
    sudo usermod -a -G docker $USER
    ```
 
-##### Kali-VirtualBox
+##### Kali VirtualBox 📦
 
 **Atención ⚠️**: los repositorios de Kali linux retiraron algunas dependencias de
 VirtualBox 6.1. como por ejemplo python2.7. Por lo tanto debemos añadir el repositorio
@@ -467,4 +458,4 @@ causar dependencias cruzadas.
    sudo usermod -a -G vboxusers $USER
    ```
 
-Listo!
+[script]: (01-instalacion-script)

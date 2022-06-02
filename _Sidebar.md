@@ -3,9 +3,9 @@
 
 ### Instalación
 
-### [Script]
-
-### [Alternativas]
+> ### [Script]
+>
+> ### [Alternativas]
 
 <!-- markdownlint-disable MD033 -->
 [Inicio]: <Home>

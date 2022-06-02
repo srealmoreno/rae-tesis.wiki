@@ -17,7 +17,7 @@ Instalación de herramientas necesarias para la elaboración de las prácticas
 ## 🔗 Alternativas
 
 Si tu sistema operativo no aparece en la lista, puedes instalar las herramientas
-de forma manual. visita [Alternativas de instalación]
+de forma manual. visita [Alternativas de instalación](02-instalacion-alternativas.md)
 
 ## 📦 Instalación
 
@@ -99,5 +99,3 @@ Si todo está correcto, deberías de tener una salida similar a la siguiente:
 > ![Ejecución del script de manera exitosa](./assets/script-installation-success.png)
 
 **Atención ⚠️**: Para poder utilizar las herramientas, es necesario que cierres sesión.
-
-[Alternativas de instalación]: <02-instalacion-alternativas>

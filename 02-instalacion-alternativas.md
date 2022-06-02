@@ -1,31 +1,31 @@
 # 📖 Alternativas de instalación
 
-Si tu no tienes una distribución compatible con ningún [script] de instalación o
-si el script de instalación no funciona correctamente, puedes instalar las herramientas
-de forma manual.
+Si tu no tienes una distribución compatible con ningún [script](01-instalacion-script.md)
+de instalación o si el script de instalación no funciona correctamente, puedes
+instalar las herramientas de forma manual.
 
 - 🔧 Instalación de herramientas:
 
   - [Ubuntu ⭕️](#ubuntu-)
-    - [Dependencias 📋](#ubuntu-dependencias-)
-      - [Instalación de GNS3 🦎](#ubuntu-gns3-)
-      - [Instalación de Docker 🐋](#ubuntu-docker-)
-      - [Instalación de VirtualBox  📦](#ubuntu-virtualbox-)
+    - [Dependencias](#ubuntu-dependencias-)
+      - [Instalación de GNS3](#ubuntu-gns3-)
+      - [Instalación de Docker](#ubuntu-docker-)
+      - [Instalación de VirtualBox](#ubuntu-virtualbox-)
   - [Debian ꩜](#debian-)
     - [Dependencias](#debian-dependencias-)
-      - [Instalación de GNS3 🦎](#debian-gns3-)
-      - [Instalación de Docker 🐋](#debian-docker-)
-      - [Instalación de VirtualBox 📦](#debian-virtualbox-)
+      - [Instalación de GNS3](#debian-gns3-)
+      - [Instalación de Docker](#debian-docker-)
+      - [Instalación de VirtualBox](#debian-virtualbox-)
   - [Arch Linux 🅰️](#arch-)
-    - [Dependencias 📋](#arch-dependencias-)
-      - [Instalación de GNS3 🦎](#arch-gns3-)
-      - [Instalación de Docker 🐋](#arch-docker-)
-      - [Instalación de VirtualBox 📦](#arch-virtualbox-)
+    - [Dependencias](#arch-dependencias-)
+      - [Instalación de GNS3](#arch-gns3-)
+      - [Instalación de Docker](#arch-docker-)
+      - [Instalación de VirtualBox](#arch-virtualbox-)
   - [Kali 🐉](#kali-)
-    - [Dependencias 📋](#kali-dependencias-)
-      - [Instalación de GNS3 🦎](#kali-gns3-)
-      - [Instalación de Docker 🐋](#kali-docker-)
-      - [Instalación de VirtualBox 📦](#kali-virtualbox-)
+    - [Dependencias](#kali-dependencias-)
+      - [Instalación de GNS3](#kali-gns3-)
+      - [Instalación de Docker](#kali-docker-)
+      - [Instalación de VirtualBox](#kali-virtualbox-)
 
 - 🚀 Plantillas e imagen Docker:
 
@@ -457,5 +457,3 @@ causar dependencias cruzadas.
    ```bash
    sudo usermod -a -G vboxusers $USER
    ```
-
-[script]: (01-instalacion-script)

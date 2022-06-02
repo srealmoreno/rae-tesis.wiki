@@ -4,24 +4,24 @@ Instalación de herramientas necesarias para la elaboración de las prácticas
 
 ## Requisitos 📋
 
-- Sistema operativo 🐧
-  - Ubuntu ⭕️
+- 🐧 Sistema operativo
+  - ⭕️ Ubuntu
     - Bionic (18.04)
     - Focal (20.04)
     - Derivados
-  - Debian ꩜
+  - ꩜ Debian
     - Buster (10)
     - Bullseye (11)
-- Usuario con permisos sudo 🥷
+- 🥷 Usuario con permisos sudo
   
-## Alternativas 🔗
+## 🔗 Alternativas
 
 Si tu sistema operativo no aparece en la lista, puedes instalar las herramientas
 de forma manual. visita [Alternativas de instalación](./Alternativas-instalacion.md)
 
-## Instalación 📦
+## 📦 Instalación
 
-### Ubuntu ⭕️
+### ⭕️ Ubuntu
 
 1. Descarga el script de instalación
 
@@ -41,9 +41,9 @@ de forma manual. visita [Alternativas de instalación](./Alternativas-instalacio
     sudo ./rae-ubuntu-install.sh
     ```
 
-    ¿Cómo se utiliza el script? ver más [abajo](#ejecución-🚀)
+    ¿Cómo se utiliza el script? ver más [abajo](#-ejecución)
 
-### Debian ꩜
+### ꩜ Debian
 
 1. Descarga el script de instalación
 
@@ -63,9 +63,9 @@ de forma manual. visita [Alternativas de instalación](./Alternativas-instalacio
     sudo ./rae-debian-install.sh
     ```
 
-    ¿Cómo se utiliza el script? ver más [abajo](#ejecución-🚀)
+    ¿Cómo se utiliza el script? ver más [abajo](#-ejecución)
 
-## Ejecución 🚀
+## 🚀 Ejecución
 
 El script recibe por parámetro al menos una opción:
 

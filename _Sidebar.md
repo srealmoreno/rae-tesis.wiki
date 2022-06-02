@@ -1,6 +1,10 @@
 ### [Inicio]
 
 #### [Instalación]
+- [Script]
+- [Alternativas]
 
-[Inicio]: <home>
-[Instalación]: <instalacion>
+[Inicio]: <Home>
+[Instalación]: <Instalacion>
+[Script]: <Instalacion>
+[Alternativas]: <Alternativas-Instalacion>

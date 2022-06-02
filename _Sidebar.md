@@ -1,11 +1,13 @@
-# [Inicio]
+<!-- markdownlint-disable MD041 -->
+### [Inicio]
 
-## Instalación
+### Instalación
 
-- [Script]
-- [Alternativas]
+### [Script]
+
+### [Alternativas]
 
 <!-- markdownlint-disable MD033 -->
 [Inicio]: <Home>
 [Script]: <01-instalacion-script>
-[Alternativas]: <01-instalacion-alternativas-script>
+[Alternativas]: <02-instalacion-alternativas>

@@ -26,6 +26,8 @@ las herramientas de forma manual. visita [Alternativas de instalación](02-insta
 
 ### Ubuntu ⭕️
 
+[![Ubuntu script install - tests](https://github.com/srealmoreno/rae-tesis/actions/workflows/01-tests-rae-ubuntu-install.yml/badge.svg)](https://github.com/srealmoreno/rae-tesis/actions/workflows/01-tests-rae-ubuntu-install.yml)
+
 1. Descarga el script de instalación
 
     ```bash
@@ -48,6 +50,8 @@ las herramientas de forma manual. visita [Alternativas de instalación](02-insta
 
 ### Debian ꩜
 
+[![Debian script install - tests](https://github.com/srealmoreno/rae-tesis/actions/workflows/02-tests-rae-debian-install.yml/badge.svg)](https://github.com/srealmoreno/rae-tesis/actions/workflows/02-tests-rae-debian-install.yml)
+
 1. Descarga el script de instalación
 
     ```bash
@@ -69,6 +73,8 @@ las herramientas de forma manual. visita [Alternativas de instalación](02-insta
     ¿Cómo se utiliza el script? ver más [abajo](#-ejecución)
 
 ### Kali 🐉
+
+[![Kali script install - tests](https://github.com/srealmoreno/rae-tesis/actions/workflows/03-tests-rae-kaili-install.yml/badge.svg)](https://github.com/srealmoreno/rae-tesis/actions/workflows/03-tests-rae-kaili-install.yml)
 
 1. Descarga el script de instalación
 

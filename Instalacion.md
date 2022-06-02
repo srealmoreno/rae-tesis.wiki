@@ -1,27 +1,27 @@
-# Instalación de Herramientas 🔧
+# 🔧 Instalación de Herramientas
 
 Instalación de herramientas necesarias para la elaboración de las prácticas
 
-## Requisitos 📋
+## 📋 Requisitos
 
-- 🐧 Sistema operativo
-  - ⭕️ Ubuntu
+- Sistema operativo Linux 🐧
+  - Ubuntu ⭕️
     - Bionic (18.04)
     - Focal (20.04)
     - Derivados
-  - ꩜ Debian
+  - Debian ꩜
     - Buster (10)
     - Bullseye (11)
-- 🥷 Usuario con permisos sudo
+- Usuario con permisos sudo 🥷
   
 ## 🔗 Alternativas
 
 Si tu sistema operativo no aparece en la lista, puedes instalar las herramientas
-de forma manual. visita [Alternativas de instalación](./Alternativas-instalacion.md)
+de forma manual. visita [[Alternativas de instalación]]
 
 ## 📦 Instalación
 
-### ⭕️ Ubuntu
+### Ubuntu ⭕️ 
 
 1. Descarga el script de instalación
 
@@ -43,7 +43,7 @@ de forma manual. visita [Alternativas de instalación](./Alternativas-instalacio
 
     ¿Cómo se utiliza el script? ver más [abajo](#-ejecución)
 
-### ꩜ Debian
+### Debian ꩜
 
 1. Descarga el script de instalación
 

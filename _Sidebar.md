@@ -1,3 +1,5 @@
 ### [Inicio]
 
 #### [Instalación]
+
+[Inicio]: <home>

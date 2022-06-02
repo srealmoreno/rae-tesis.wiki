@@ -17,7 +17,7 @@ Instalación de herramientas necesarias para la elaboración de las prácticas
 ## 🔗 Alternativas
 
 Si tu sistema operativo no aparece en la lista, puedes instalar las herramientas
-de forma manual. visita [Alternativas de instalación](02-instalacion-alternativas.md)
+de forma manual. visita [Alternativas de instalación](02-instalacion-alternativas)
 
 ## 📦 Instalación
 

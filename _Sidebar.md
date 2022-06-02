@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD041 -->
-### [Inicio](Home.md)
+### [Inicio](Home)
 
 ### Instalación
 
-- [Script](01-instalacion-script.md)
-- [Alternativas](02-instalacion-alternativas.md)
+- [Script](01-instalacion-script)
+- [Alternativas](02-instalacion-alternativas)

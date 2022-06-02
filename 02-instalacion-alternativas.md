@@ -1,6 +1,6 @@
 # 📖 Alternativas de instalación
 
-Si tu no tienes una distribución compatible con ningún [script](01-instalacion-script.md)
+Si tu no tienes una distribución compatible con ningún [script](01-instalacion-script)
 de instalación o si el script de instalación no funciona correctamente, puedes
 instalar las herramientas de forma manual.
 

@@ -3,4 +3,4 @@
 #### [Instalación]
 
 [Inicio]: <home>
-[Instalación] <instalacion>
+[Instalación]: <instalacion>

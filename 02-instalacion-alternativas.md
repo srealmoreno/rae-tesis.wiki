@@ -78,7 +78,7 @@ sudo apt install gpg wget ca-certificates lsb-release
 
 5. Añadir nuestro usuario a los grupos correspondientes:
 
-   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
+   **🛈 Atención**: Esta acción requerirá cierre de sesión para que tenga efecto
 
    ```bash
    sudo usermod -a -G libvirt,kvm,ubridge,wireshark $USER
@@ -110,7 +110,7 @@ sudo apt install gpg wget ca-certificates lsb-release
 
 4. Añadir nuestro usuario a los grupos correspondientes:
 
-   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
+   **🛈 Atención**: Esta acción requerirá cierre de sesión para que tenga efecto
 
    ```bash
    sudo usermod -a -G docker $USER
@@ -142,7 +142,7 @@ sudo apt install gpg wget ca-certificates lsb-release
 
 4. Añadir nuestro usuario a los grupos correspondientes:
 
-   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
+   **🛈 Atención**: Esta acción requerirá cierre de sesión para que tenga efecto
 
    ```bash
    sudo usermod -a -G vboxusers $USER
@@ -186,7 +186,7 @@ Probado en Debian 10 Buster y Debian 11
 
 4. Añadir nuestro usuario a los grupos correspondientes:
 
-   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
+   **🛈 Atención**: Esta acción requerirá cierre de sesión para que tenga efecto
 
    ```bash
    sudo usermod -a -G libvirt,kvm,wireshark $USER
@@ -218,7 +218,7 @@ Probado en Debian 10 Buster y Debian 11
 
 4. Añadir nuestro usuario a los grupos correspondientes:
 
-   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
+   **🛈 Atención**: Esta acción requerirá cierre de sesión para que tenga efecto
 
    ```bash
    sudo usermod -a -G docker $USER
@@ -250,7 +250,7 @@ Probado en Debian 10 Buster y Debian 11
 
 4. Añadir nuestro usuario a los grupos correspondientes:
 
-   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
+   **🛈 Atención**: Esta acción requerirá cierre de sesión para que tenga efecto
 
    ```bash
    sudo usermod -a -G vboxusers $USER
@@ -293,7 +293,7 @@ makepkg -si
 
 4. Añadir nuestro usuario a los grupos correspondientes:
 
-   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
+   **🛈 Atención**: Esta acción requerirá cierre de sesión para que tenga efecto
 
    ```bash
    sudo usermod -a -G kvm,wireshark $USER
@@ -309,7 +309,7 @@ makepkg -si
 
 2. Añadir nuestro usuario a los grupos correspondientes:
 
-   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
+   **🛈 Atención**: Esta acción requerirá cierre de sesión para que tenga efecto
 
    ```bash
    sudo usermod -a -G docker $USER
@@ -325,7 +325,7 @@ makepkg -si
 
 2. Añadir nuestro usuario a los grupos correspondientes:
 
-   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
+   **🛈 Atención**: Esta acción requerirá cierre de sesión para que tenga efecto
 
    ```bash
    sudo usermod -a -G vboxusers $USER
@@ -375,7 +375,7 @@ sudo apt install gpg wget ca-certificates
 
 4. Añadir nuestro usuario a los grupos correspondientes:
 
-   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
+   **🛈 Atención**: Esta acción requerirá cierre de sesión para que tenga efecto
 
    ```bash
    sudo usermod -a -G libvirt,kvm,wireshark $USER
@@ -407,7 +407,7 @@ sudo apt install gpg wget ca-certificates
 
 4. Añadir nuestro usuario a los grupos correspondientes:
 
-   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
+   **🛈 Atención**: Esta acción requerirá cierre de sesión para que tenga efecto
 
    ```bash
    sudo usermod -a -G docker $USER
@@ -415,7 +415,7 @@ sudo apt install gpg wget ca-certificates
 
 ##### Kali VirtualBox 📦
 
-**Atención ⚠️**: los repositorios de Kali linux retiraron algunas dependencias de
+**🛈 Atención**: los repositorios de Kali linux retiraron algunas dependencias de
 VirtualBox 6.1. como por ejemplo python2.7. Por lo tanto debemos añadir el repositorio
 de Debian Buster para poder instalar VirtualBox 6.1, esto es peligroso ya que podría
 causar dependencias cruzadas.
@@ -452,7 +452,7 @@ causar dependencias cruzadas.
 
 5. Añadir nuestro usuario a los grupos correspondientes:
 
-   **Atención ⚠️**: Esta acción requerirá cierre de sesión para que tenga efecto
+   **🛈 Atención**: Esta acción requerirá cierre de sesión para que tenga efecto
 
    ```bash
    sudo usermod -a -G vboxusers $USER

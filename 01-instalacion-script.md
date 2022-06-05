@@ -74,7 +74,7 @@ las herramientas de forma manual. visita [Alternativas de instalación](02-insta
 
 ### Kali 🐉
 
-[![Kali script install - tests](https://github.com/srealmoreno/rae-tesis/actions/workflows/03-tests-rae-kaili-install.yml/badge.svg)](https://github.com/srealmoreno/rae-tesis/actions/workflows/03-tests-rae-kaili-install.yml)
+[![🐉 Kali script install - tests](https://github.com/srealmoreno/rae-tesis/actions/workflows/03-tests-rae-kail-install.yml/badge.svg)](https://github.com/srealmoreno/rae-tesis/actions/workflows/03-tests-rae-kail-install.yml)
 
 1. Descarga el script de instalación
 

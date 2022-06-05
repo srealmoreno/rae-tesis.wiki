@@ -263,7 +263,7 @@ Probado en Debian 10 Buster y Debian 11
 Instalar las dependencias:
 
 ```bash
-sudo pacman -Sy git
+sudo pacman -Sy git binutils fakeroot make gcc
 # Instalar yay
 git clone https://aur.archlinux.org/yay.git
 cd yay
